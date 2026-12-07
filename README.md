@@ -115,11 +115,11 @@ Rice disease diagnosis system with backend on AWS EC2 and frontend on Vercel, us
 ## Recent Activity 
 
 <!--RECENT_ACTIVITY:start--> 
-1. ⬆️ Pushed undefined commit(s) to [BeauBryanDev/Thoth-Sphinx](https://github.com/BeauBryanDev/Thoth-Sphinx)<br>
-2. 💬 Commented on [#9](https://github.com/Md-Sifat-Bin-Jibon/vidsearch/issues/9#issuecomment-7424931449) in [Md-Sifat-Bin-Jibon/vidsearch](https://github.com/Md-Sifat-Bin-Jibon/vidsearch)<br>
-3. ⭐ Starred [SigmaHQ/pySigma](https://github.com/SigmaHQ/pySigma)<br>
-4. 💪 Opened PR [#31](undefined) in [Md-Sifat-Bin-Jibon/vidsearch](https://github.com/Md-Sifat-Bin-Jibon/vidsearch)<br>
-5. 💬 Commented on [#16](https://github.com/Md-Sifat-Bin-Jibon/vidsearch/issues/16#issuecomment-7415798955) in [Md-Sifat-Bin-Jibon/vidsearch](https://github.com/Md-Sifat-Bin-Jibon/vidsearch)<br>
+1. ✔️ Closed issue [#3](https://github.com/BeauBryanDev/oryza_mind/issues/3) in [BeauBryanDev/oryza_mind](https://github.com/BeauBryanDev/oryza_mind)<br>
+2. ⬆️ Pushed undefined commit(s) to [BeauBryanDev/vidsearch](https://github.com/BeauBryanDev/vidsearch)<br>
+3. ⬆️ Pushed undefined commit(s) to [BeauBryanDev/oryza_mind](https://github.com/BeauBryanDev/oryza_mind)<br>
+4. 💪 Opened PR [#69](undefined) in [Md-Sifat-Bin-Jibon/vidsearch](https://github.com/Md-Sifat-Bin-Jibon/vidsearch)<br>
+5. ⬆️ Pushed undefined commit(s) to [BeauBryanDev/Thoth-Sphinx](https://github.com/BeauBryanDev/Thoth-Sphinx)<br>
 <!--RECENT_ACTIVITY:end-->
 1. ⭐ Starred [gauravsdeshmukh/FlowPy](https://github.com/gauravsdeshmukh/FlowPy)<br>
 2. ⬆️ Pushed undefined commit(s) to [BeauBryanDev/Itaca_capstone_project](https://github.com/BeauBryanDev/Itaca_capstone_project)<br>
