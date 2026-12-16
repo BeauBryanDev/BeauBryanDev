@@ -115,11 +115,11 @@ Rice disease diagnosis system with backend on AWS EC2 and frontend on Vercel, us
 ## Recent Activity 
 
 <!--RECENT_ACTIVITY:start--> 
-1. ⭐ Starred [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2)<br>
-2. ⬆️ Pushed undefined commit(s) to [BeauBryanDev/vidsearch](https://github.com/BeauBryanDev/vidsearch)<br>
-3. ⭐ Starred [ML-SystemDesign/MLSystemDesign](https://github.com/ML-SystemDesign/MLSystemDesign)<br>
-4. ⬆️ Pushed undefined commit(s) to [BeauBryanDev/oryza_mind](https://github.com/BeauBryanDev/oryza_mind)<br>
-5. ⬆️ Pushed undefined commit(s) to [BeauBryanDev/vidsearch](https://github.com/BeauBryanDev/vidsearch)<br>
+1. 💬 Commented on [#187](https://github.com/Md-Sifat-Bin-Jibon/vidsearch/issues/187#issuecomment-7758228069) in [Md-Sifat-Bin-Jibon/vidsearch](https://github.com/Md-Sifat-Bin-Jibon/vidsearch)<br>
+2. 💬 Commented on [#182](https://github.com/Md-Sifat-Bin-Jibon/vidsearch/issues/182#issuecomment-7758204394) in [Md-Sifat-Bin-Jibon/vidsearch](https://github.com/Md-Sifat-Bin-Jibon/vidsearch)<br>
+3. 💪 Opened PR [#212](undefined) in [Md-Sifat-Bin-Jibon/vidsearch](https://github.com/Md-Sifat-Bin-Jibon/vidsearch)<br>
+4. 💪 Opened PR [#211](undefined) in [Md-Sifat-Bin-Jibon/vidsearch](https://github.com/Md-Sifat-Bin-Jibon/vidsearch)<br>
+5. 💬 Commented on [#90](https://github.com/Md-Sifat-Bin-Jibon/vidsearch/issues/90#issuecomment-7753338918) in [Md-Sifat-Bin-Jibon/vidsearch](https://github.com/Md-Sifat-Bin-Jibon/vidsearch)<br>
 <!--RECENT_ACTIVITY:end-->
 1. ⭐ Starred [gauravsdeshmukh/FlowPy](https://github.com/gauravsdeshmukh/FlowPy)<br>
 2. ⬆️ Pushed undefined commit(s) to [BeauBryanDev/Itaca_capstone_project](https://github.com/BeauBryanDev/Itaca_capstone_project)<br>
