@@ -93,11 +93,11 @@ Real-time rock fragment segmentation and granulometry for mining conveyor belts,
 ## Recent Activity
  
 <!--RECENT_ACTIVITY:start--> 
-1. ⬆️ Pushed undefined commit(s) to [BeauBryanDev/mnemosyne](https://github.com/BeauBryanDev/mnemosyne)<br>
-2. ⭐ Starred [r-barnes/richdem](https://github.com/r-barnes/richdem)<br>
-3. ⭐ Starred [facebookresearch/faiss](https://github.com/facebookresearch/faiss)<br>
-4. ⭐ Starred [amunozdev/voiceorbs](https://github.com/amunozdev/voiceorbs)<br>
-5. ⭐ Starred [awslabs/llrt](https://github.com/awslabs/llrt)<br>
+1. ⬆️ Pushed undefined commit(s) to [BeauBryanDev/vidsearch](https://github.com/BeauBryanDev/vidsearch)<br>
+2. ⬆️ Pushed undefined commit(s) to [BeauBryanDev/mnemosyne](https://github.com/BeauBryanDev/mnemosyne)<br>
+3. ⭐ Starred [MinhNguyenDS/AI-pdf-books](https://github.com/MinhNguyenDS/AI-pdf-books)<br>
+4. ⬆️ Pushed undefined commit(s) to [BeauBryanDev/mnemosyne](https://github.com/BeauBryanDev/mnemosyne)<br>
+5. ⭐ Starred [r-barnes/richdem](https://github.com/r-barnes/richdem)<br>
 <!--RECENT_ACTIVITY:end-->
 ## GitHub Stats
 
