@@ -93,11 +93,11 @@ Real-time rock fragment segmentation and granulometry for mining conveyor belts,
 ## Recent Activity
  
 <!--RECENT_ACTIVITY:start--> 
-1. ⬆️ Pushed undefined commit(s) to [BeauBryanDev/crocol](https://github.com/BeauBryanDev/crocol)<br>
-2. ⬆️ Pushed undefined commit(s) to [BeauBryanDev/mnemosyne](https://github.com/BeauBryanDev/mnemosyne)<br>
-3. ⬆️ Pushed undefined commit(s) to [BeauBryanDev/mnemosyne](https://github.com/BeauBryanDev/mnemosyne)<br>
-4. ⬆️ Pushed undefined commit(s) to [BeauBryanDev/mnemosyne](https://github.com/BeauBryanDev/mnemosyne)<br>
-5. ⭐ Starred [exprmntl/orb-ui](https://github.com/exprmntl/orb-ui)<br>
+1. ✔️ Closed issue [#2](https://github.com/BeauBryanDev/Thoth-Sphinx/issues/2) in [BeauBryanDev/Thoth-Sphinx](https://github.com/BeauBryanDev/Thoth-Sphinx)<br>
+2. ✔️ Closed issue [#3](https://github.com/BeauBryanDev/Thoth-Sphinx/issues/3) in [BeauBryanDev/Thoth-Sphinx](https://github.com/BeauBryanDev/Thoth-Sphinx)<br>
+3. ⭐ Starred [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning)<br>
+4. ⬆️ Pushed undefined commit(s) to [BeauBryanDev/crocol](https://github.com/BeauBryanDev/crocol)<br>
+5. ⬆️ Pushed undefined commit(s) to [BeauBryanDev/crocol](https://github.com/BeauBryanDev/crocol)<br>
 <!--RECENT_ACTIVITY:end-->
 ## GitHub Stats
 
