@@ -93,10 +93,10 @@ Real-time rock fragment segmentation and granulometry for mining conveyor belts,
 ## Recent Activity
  
 <!--RECENT_ACTIVITY:start--> 
-1. ⬆️ Pushed undefined commit(s) to [BeauBryanDev/Thoth-Sphinx](https://github.com/BeauBryanDev/Thoth-Sphinx)<br>
-2. ⬆️ Pushed undefined commit(s) to [BeauBryanDev/mnemosyne](https://github.com/BeauBryanDev/mnemosyne)<br>
-3. ⬆️ Pushed undefined commit(s) to [BeauBryanDev/melkov](https://github.com/BeauBryanDev/melkov)<br>
-4. ⬆️ Pushed undefined commit(s) to [BeauBryanDev/mnemosyne](https://github.com/BeauBryanDev/mnemosyne)<br>
+1. ⬆️ Pushed undefined commit(s) to [BeauBryanDev/mnemosyne](https://github.com/BeauBryanDev/mnemosyne)<br>
+2. ⬆️ Pushed undefined commit(s) to [BeauBryanDev/Thoth-Sphinx](https://github.com/BeauBryanDev/Thoth-Sphinx)<br>
+3. ⬆️ Pushed undefined commit(s) to [BeauBryanDev/maison-roast](https://github.com/BeauBryanDev/maison-roast)<br>
+4. ⬆️ Pushed undefined commit(s) to [BeauBryanDev/aegis-river-sentinel](https://github.com/BeauBryanDev/aegis-river-sentinel)<br>
 5. ⬆️ Pushed undefined commit(s) to [BeauBryanDev/Thoth-Sphinx](https://github.com/BeauBryanDev/Thoth-Sphinx)<br>
 <!--RECENT_ACTIVITY:end-->
 ## GitHub Stats
